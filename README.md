@@ -14,5 +14,5 @@
 
 -  I regularly write articles on [https://alhabalti.de](https://alhabalti.de)
 
--  How to reach me **Alhabalti@gmx.de**
+-  How to reach me **info@alhabalti.de**
 
