@@ -1,14 +1,10 @@
 <div align="center">
 
+<a href="https://alhabalti.studio">
+  <img src="https://raw.githubusercontent.com/Alhabalti/Alhabalti/profile-banner/banner.svg" width="100%" alt="Abdullah Alhabalti" />
+</a>
+
 <br><br>
-
-<sub> B E R L I N &nbsp; — &nbsp; G E R M A N Y </sub>
-
-# Abdullah Alhabalti
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3000&pause=1800&color=888888&center=true&vCenter=true&width=500&height=55&lines=I+design+digital+experiences.;I+build+things+for+the+web.;I+tell+stories+through+a+lens.;Somewhere+between+design+and+code." alt="Introduction" />
-
-<br>
 
 I work at the intersection of **design, technology and visual storytelling.**
 <br>
@@ -16,9 +12,9 @@ Currently studying International Media Informatics at HTW Berlin.
 
 <br><br>
 
-`01` &nbsp; Development &nbsp;&nbsp;&nbsp; `02` &nbsp; Design &nbsp;&nbsp;&nbsp; `03` &nbsp; Production
+[Website](https://alhabalti.studio) &nbsp;&nbsp; / &nbsp;&nbsp; [Portfolio](https://alhabalti.studio/design/) &nbsp;&nbsp; / &nbsp;&nbsp; [Instagram](https://www.instagram.com/abdullah_alhabalti/) &nbsp;&nbsp; / &nbsp;&nbsp; [Contact](mailto:info@alhabalti.de)
 
-<br><br>
+<br>
 
 </div>
 
@@ -26,19 +22,19 @@ Currently studying International Media Informatics at HTW Berlin.
 
 <br>
 
-### &nbsp; 01 &nbsp; / &nbsp; Currently
+### 01 &nbsp; / &nbsp; Currently
 
 <br>
 
 **[Alhabalti Studio](https://alhabalti.studio)** &nbsp; / &nbsp; Founder & Developer
 <br>
-Building a collection of 15 free digital tools for the Arabic-speaking community.
+Building an ecosystem of 15 free digital tools for the Arabic-speaking community.
 
 <br>
 
 **UniDocs** &nbsp; / &nbsp; Full-Stack Development
 <br>
-Rethinking university document management through modern web technologies.
+Developing a university document management platform with React, PostgreSQL and microservices.
 
 <br>
 
@@ -52,17 +48,31 @@ Computer Graphics, Image Processing, Game Physics and DevOps.
 
 <br>
 
-### &nbsp; 02 &nbsp; / &nbsp; Toolbox
+### 02 &nbsp; / &nbsp; Toolbox
 
 <br>
 
-**Development** &nbsp; / &nbsp; TypeScript · React · Node.js · C# · PostgreSQL
+**Development**
+<br>
+TypeScript &nbsp; · &nbsp; React &nbsp; · &nbsp; Node.js &nbsp; · &nbsp; C# &nbsp; · &nbsp; PostgreSQL
 
-**Infrastructure** &nbsp; / &nbsp; Docker · Git · CI/CD
+<br>
 
-**Design** &nbsp; / &nbsp; Figma · Illustrator · Photoshop · Blender
+**Infrastructure**
+<br>
+Docker &nbsp; · &nbsp; Git &nbsp; · &nbsp; CI/CD &nbsp; · &nbsp; Linux
 
-**Production** &nbsp; / &nbsp; Photography · Filmmaking · Motion Design
+<br>
+
+**Design**
+<br>
+Figma &nbsp; · &nbsp; Illustrator &nbsp; · &nbsp; Photoshop &nbsp; · &nbsp; Blender
+
+<br>
+
+**Production**
+<br>
+Photography &nbsp; · &nbsp; Filmmaking &nbsp; · &nbsp; Motion Design
 
 <br>
 
@@ -72,16 +82,22 @@ Computer Graphics, Image Processing, Game Physics and DevOps.
 
 <div align="center">
 
-<sub> H A V E &nbsp; S O M E T H I N G &nbsp; I N &nbsp; M I N D ? </sub>
+<sub> B E Y O N D &nbsp; T H E &nbsp; C O D E </sub>
 
-## Let's create something.
+<br>
 
-[Website](https://alhabalti.studio) &nbsp;&nbsp; / &nbsp;&nbsp; [Get in touch](mailto:info@alhabalti.de)
+### From pixels to products.
+
+I enjoy turning ideas into digital experiences,
+<br>
+whether through code, design or a camera lens.
 
 <br><br>
 
-<sub> Designed & built with intention. </sub>
+**[alhabalti.studio](https://alhabalti.studio)**
 
-<br>
+<sub> BERLIN &nbsp; / &nbsp; GERMANY </sub>
+
+<br><br>
 
 </div>
