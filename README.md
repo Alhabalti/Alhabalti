@@ -1,18 +1,87 @@
 <div align="center">
 
-<h1>Hi, I'm Abdullah Alhabalti <img src="https://raw.githubusercontent.com/lipis/flag-icons/main/flags/4x3/sy.svg" width="35" valign="middle"/> </h1>
+<br><br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=4A90E2&center=true&vCenter=true&width=500&lines=Media+Informatics+Student)](https://git.io/typing-svg)
+<sub> B E R L I N &nbsp; — &nbsp; G E R M A N Y </sub>
 
----
+# Abdullah Alhabalti
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=22&duration=3000&pause=1800&color=888888&center=true&vCenter=true&width=500&height=55&lines=I+design+digital+experiences.;I+build+things+for+the+web.;I+tell+stories+through+a+lens.;Somewhere+between+design+and+code." alt="Introduction" />
+
+<br>
+
+I work at the intersection of **design, technology and visual storytelling.**
+<br>
+Currently studying International Media Informatics at HTW Berlin.
+
+<br><br>
+
+`01` &nbsp; Development &nbsp;&nbsp;&nbsp; `02` &nbsp; Design &nbsp;&nbsp;&nbsp; `03` &nbsp; Production
+
+<br><br>
+
 </div>
 
-- **Developing UniDocs:** A robust university document management platform built with React and PostgreSQL. I am implementing a microservices architecture with an API Gateway, managing complex database relations, and leveraging my full UX/UI design expertise to deliver a seamless user experience.
+---
 
-- **Diving deeper into Image Processing Algorithms:** Studying advanced techniques like filtering, edge detection, and compression standards (such as JPEG and PNG), alongside bitrate optimization.
+<br>
 
+### &nbsp; 01 &nbsp; / &nbsp; Currently
 
--  I regularly write articles on [https://alhabalti.studio](https://alhabalti.studio)
+<br>
 
--  How to reach me **info@alhabalti.de**
+**[Alhabalti Studio](https://alhabalti.studio)** &nbsp; / &nbsp; Founder & Developer
+<br>
+Building a collection of 15 free digital tools for the Arabic-speaking community.
 
+<br>
+
+**UniDocs** &nbsp; / &nbsp; Full-Stack Development
+<br>
+Rethinking university document management through modern web technologies.
+
+<br>
+
+**Exploring** &nbsp; / &nbsp; Continuous Learning
+<br>
+Computer Graphics, Image Processing, Game Physics and DevOps.
+
+<br>
+
+---
+
+<br>
+
+### &nbsp; 02 &nbsp; / &nbsp; Toolbox
+
+<br>
+
+**Development** &nbsp; / &nbsp; TypeScript · React · Node.js · C# · PostgreSQL
+
+**Infrastructure** &nbsp; / &nbsp; Docker · Git · CI/CD
+
+**Design** &nbsp; / &nbsp; Figma · Illustrator · Photoshop · Blender
+
+**Production** &nbsp; / &nbsp; Photography · Filmmaking · Motion Design
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
+
+<sub> H A V E &nbsp; S O M E T H I N G &nbsp; I N &nbsp; M I N D ? </sub>
+
+## Let's create something.
+
+[Website](https://alhabalti.studio) &nbsp;&nbsp; / &nbsp;&nbsp; [Get in touch](mailto:info@alhabalti.de)
+
+<br><br>
+
+<sub> Designed & built with intention. </sub>
+
+<br>
+
+</div>
