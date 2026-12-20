@@ -12,7 +12,7 @@
 - **Diving deeper into Image Processing Algorithms:** Studying advanced techniques like filtering, edge detection, and compression standards (such as JPEG and PNG), alongside bitrate optimization.
 
 
--  I regularly write articles on [https://alhabalti.de](https://alhabalti.de)
+-  I regularly write articles on [https://alhabalti.studio](https://alhabalti.studio)
 
 -  How to reach me **info@alhabalti.de**
 
